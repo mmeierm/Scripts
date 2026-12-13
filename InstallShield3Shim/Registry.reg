@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\NtVdm64\INSTALLSHIELD3]
+"MappedExeName"="C:\\ProgramData\\RockwellControlFlashShim\\InstallShield_3_Setup_Shim.exe"
+"CommandLine"="%m"
+"InternalName"="*"
+"ProductName"="InstallShield"
+"ProductVersion"="3*"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows NT\CurrentVersion\NtVdm64\INSTALLSHIELD3]
+"MappedExeName"="C:\\ProgramData\\RockwellControlFlashShim\\InstallShield_3_Setup_Shim.exe"
+"CommandLine"="%m"
+"InternalName"="*"
+"ProductName"="InstallShield"
+"ProductVersion"="3*"
